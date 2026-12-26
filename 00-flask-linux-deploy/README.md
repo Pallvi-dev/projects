@@ -24,12 +24,23 @@ Browser -> Nginx (HTTPS) -> Gunicorn -> Flask app -> PostgreSQL
 | Day | Task | Done |
 |-----|------|------|
 | 1 | Repo, Ubuntu 24.04 environment, SSH key, first commit | Yes |
-| 2 | Flask and PostgreSQL by hand | No |
+| 2 | Flask and PostgreSQL by hand | Yes |
 | 3 | Gunicorn and systemd | No |
 | 4 | Nginx and ufw firewall | No |
 | 5 | HTTPS (self-signed certificate) | No |
 | 6 | Bash setup script and cron backups | No |
 | 7 | Break-and-fix drills, troubleshooting log | No |
+
+## What I did so far
+- Day1: 
+- Set up Ubuntu 24.04 (WSL2), a GitHub SSH key, and the repo.
+- Day2 :
+- Installed PostgreSQL and created database `flaskdb` and user `flaskuser`.
+- Created a Python venv and installed Flask and psycopg2-binary.
+- Wrote a simple Flask app that counts page visits in PostgreSQL.
+- Kept the database password out of the code, using the `DB_PASSWORD` environment variable.
+- Tested it locally with `curl`.
+
 
 ## Notes
 - HTTPS uses a self-signed certificate because this runs locally.
